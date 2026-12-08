@@ -276,3 +276,4 @@ hash redis-8.2.13.tar.gz sha256 34b9e449ed87a2ff452ad703a52823248a2b5d14c4652d40
 hash redis-8.4.10.tar.gz sha256 08100536bac584ba57db7898cbf6dcfbfb7317595dc6e7b80d71da8227ac24ce http://download.redis.io/releases/redis-8.4.10.tar.gz
 hash redis-8.6.10.tar.gz sha256 49cdc72943ffff6229f3ece48e5644f1569349501a91cefa90dca369ef6c7f28 http://download.redis.io/releases/redis-8.6.10.tar.gz
 hash redis-8.8.6.tar.gz sha256 ac29d4217892d61b8c49345df7ccea92f7f5dde065f94ad86e2d3a5e6f9d3395 http://download.redis.io/releases/redis-8.8.6.tar.gz
+hash redis-8.10.5.tar.gz sha256 d121690b2d54a3b04fe4f90a39be74408e1ea8b2e9b2dba47ea0fbda86a87962 http://download.redis.io/releases/redis-8.10.5.tar.gz
